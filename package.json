@@ -1,0 +1,50 @@
+{
+  "name": "env-seal",
+  "version": "0.0.6",
+  "description": "Strict, zero-dependency environment schema validator for Node, Deno, and Bun.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "tsx tests/demo_usage.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "env",
+    "validation",
+    "strict-typing",
+    "schema",
+    "runtime-safety",
+    "node",
+    "deno",
+    "bun",
+    "dotenv"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "env-seal": "^0.0.6"
+  }
+}

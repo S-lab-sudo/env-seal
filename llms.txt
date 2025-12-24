@@ -1,0 +1,17 @@
+# Env-Seal
+
+Strict, zero-dependency environment schema validator for Node, Deno, and Bun.
+
+## Core API
+- define(schema, options?): Main entry point.
+- e.string(): Define string variable.
+- e.number(): Define number variable (auto-coerced).
+- e.boolean(): Define boolean (accepts true/1/yes/on).
+
+## Modifiers
+- .default(value): Sets fallback.
+- .optional(): Marks as optional (T | undefined).
+- .secret(): Redacts from logs and JSON.stringify.
+
+## Testing
+Use `define(schema, { env: { KEY: 'val' } })` to mock environment variables without global mutation.
